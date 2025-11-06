@@ -1,0 +1,137 @@
+{
+  "faisceau_indices": {
+    "title": "Faisceau d'Indices pour l'Évaluation de l'Innovation",
+    "description": "Questions permettant d'examiner le caractère innovant d'une solution proposée dans le cadre d'un appel d'offres public",
+    "dimensions": [
+      {
+        "id": "characteristics",
+        "label": "Caractéristiques de la solution envisagée",
+        "questions": [
+          {
+            "id": "char_1",
+            "question": "La solution propose-t-elle des fonctionnalités, performances ou caractéristiques techniques nouvelles ou sensiblement améliorées par rapport aux solutions existantes sur le marché ?",
+            "type": "boolean",
+            "weight": 1.0
+          },
+          {
+            "id": "char_2",
+            "question": "La solution utilise-t-elle des technologies, matériaux, composants ou méthodes nouvelles ou récemment développées ?",
+            "type": "boolean",
+            "weight": 1.0
+          },
+          {
+            "id": "char_3",
+            "question": "La solution présente-t-elle une rupture significative par rapport aux solutions conventionnelles du marché ?",
+            "type": "boolean",
+            "weight": 1.2
+          },
+          {
+            "id": "char_4",
+            "question": "La solution intègre-t-elle des éléments de propriété intellectuelle (brevets, marques, savoir-faire) nouveaux ou protégés ?",
+            "type": "boolean",
+            "weight": 0.8
+          }
+        ]
+      },
+      {
+        "id": "objectives",
+        "label": "Objectifs poursuivis par cette solution",
+        "questions": [
+          {
+            "id": "obj_1",
+            "question": "La solution répond-elle à un besoin non satisfait ou mal satisfait par les solutions existantes ?",
+            "type": "boolean",
+            "weight": 1.0
+          },
+          {
+            "id": "obj_2",
+            "question": "La solution permet-elle d'atteindre des objectifs de performance, d'efficacité ou de qualité supérieurs aux solutions existantes ?",
+            "type": "boolean",
+            "weight": 1.0
+          },
+          {
+            "id": "obj_3",
+            "question": "La solution contribue-t-elle à la réalisation d'objectifs de développement durable, de transition écologique ou d'inclusion sociale ?",
+            "type": "boolean",
+            "weight": 1.1
+          },
+          {
+            "id": "obj_4",
+            "question": "La solution permet-elle une amélioration significative des processus, de l'organisation ou des méthodes de travail ?",
+            "type": "boolean",
+            "weight": 1.0
+          }
+        ]
+      },
+      {
+        "id": "operational_status",
+        "label": "État d'avancement opérationnel",
+        "questions": [
+          {
+            "id": "op_1",
+            "question": "La solution est-elle au stade de développement avancé (prototype fonctionnel, pilote, ou déploiement initial) ?",
+            "type": "boolean",
+            "weight": 1.0
+          },
+          {
+            "id": "op_2",
+            "question": "La solution a-t-elle fait l'objet de tests, d'expérimentations ou de validations en conditions réelles ou proches des conditions réelles ?",
+            "type": "boolean",
+            "weight": 1.0
+          },
+          {
+            "id": "op_3",
+            "question": "La solution est-elle prête à être déployée ou commercialisée dans un délai raisonnable (moins de 2 ans) ?",
+            "type": "boolean",
+            "weight": 0.9
+          },
+          {
+            "id": "op_4",
+            "question": "Existe-t-il des références, cas d'usage ou retours d'expérience démontrant la faisabilité et l'efficacité de la solution ?",
+            "type": "boolean",
+            "weight": 0.8
+          }
+        ]
+      },
+      {
+        "id": "company_status",
+        "label": "Statut de l'entreprise qui la propose",
+        "questions": [
+          {
+            "id": "comp_1",
+            "question": "L'entreprise est-elle une start-up, une PME innovante, ou une entreprise en phase de développement ?",
+            "type": "boolean",
+            "weight": 0.7
+          },
+          {
+            "id": "comp_2",
+            "question": "L'entreprise dispose-t-elle d'une activité de recherche et développement significative ?",
+            "type": "boolean",
+            "weight": 0.8
+          },
+          {
+            "id": "comp_3",
+            "question": "L'entreprise a-t-elle reçu des financements, labels ou reconnaissances liés à l'innovation (BPI, labels, prix, etc.) ?",
+            "type": "boolean",
+            "weight": 0.7
+          },
+          {
+            "id": "comp_4",
+            "question": "La solution proposée est-elle au cœur de l'activité et de la stratégie de développement de l'entreprise ?",
+            "type": "boolean",
+            "weight": 0.8
+          }
+        ]
+      }
+    ]
+  },
+  "scoring": {
+    "method": "weighted_sum",
+    "threshold": {
+      "innovative": 0.6,
+      "highly_innovative": 0.8
+    },
+    "description": "Le score est calculé comme la somme pondérée des réponses positives, divisée par la somme des poids totaux possibles"
+  }
+}
+

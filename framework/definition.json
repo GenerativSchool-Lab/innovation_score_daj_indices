@@ -1,0 +1,61 @@
+{
+  "framework": {
+    "name": "Cadre d'Évaluation de l'Innovation - Achat Public Français",
+    "version": "2024",
+    "source": "Direction des Affaires Juridiques (DAJ)",
+    "reference": "https://www.economie.gouv.fr/daj/commande-publique/achats-publics-durables-et-dinnovation/achat-public-de-solutions-innovantes"
+  },
+  "definition": {
+    "title": "Définition de l'Innovation selon le Code de la Commande Publique",
+    "description": "Une solution est considérée comme innovante si elle consiste en des travaux, fournitures ou services nouveaux ou sensiblement améliorés.",
+    "manifestations": [
+      {
+        "id": "production",
+        "label": "Nouveaux procédés de production ou de construction",
+        "description": "Mise en œuvre de nouveaux procédés de production ou de construction"
+      },
+      {
+        "id": "commercialisation",
+        "label": "Nouvelles méthodes de commercialisation",
+        "description": "Adoption d'une nouvelle méthode de commercialisation"
+      },
+      {
+        "id": "organisationnelle",
+        "label": "Nouvelles méthodes organisationnelles",
+        "description": "Introduction d'une nouvelle méthode organisationnelle dans les pratiques, l'organisation du lieu de travail ou les relations extérieures de l'entreprise"
+      }
+    ]
+  },
+  "evaluation_tool": {
+    "name": "Faisceau d'Indices",
+    "description": "Outil d'évaluation sous forme de questions permettant d'examiner le caractère innovant d'une solution",
+    "dimensions": [
+      {
+        "id": "characteristics",
+        "label": "Caractéristiques de la solution",
+        "description": "Questions portant sur les caractéristiques de la solution envisagée"
+      },
+      {
+        "id": "objectives",
+        "label": "Objectifs poursuivis",
+        "description": "Questions portant sur les objectifs poursuivis par cette solution"
+      },
+      {
+        "id": "operational_status",
+        "label": "État d'avancement opérationnel",
+        "description": "Questions portant sur l'état d'avancement opérationnel de la solution"
+      },
+      {
+        "id": "company_status",
+        "label": "Statut de l'entreprise",
+        "description": "Questions portant sur le statut de l'entreprise qui la propose"
+      }
+    ]
+  },
+  "innov_score": {
+    "name": "Innov'score",
+    "description": "Questionnaire en ligne inspiré du faisceau d'indices, développé par la Direction des Achats de l'État",
+    "purpose": "Faciliter l'évaluation du caractère innovant des solutions proposées"
+  }
+}
+

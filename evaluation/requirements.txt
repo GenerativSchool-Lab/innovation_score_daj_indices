@@ -1,0 +1,6 @@
+# Requirements pour l'évaluateur d'innovation
+# Python 3.8+
+
+# Aucune dépendance externe requise pour l'instant
+# Utilise uniquement la bibliothèque standard Python
+

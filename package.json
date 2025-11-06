@@ -1,0 +1,24 @@
+{
+  "name": "innovation-evaluator",
+  "version": "1.0.0",
+  "description": "Évaluateur d'innovation pour les achats publics français",
+  "scripts": {
+    "install": "pip3 install -r backend/requirements.txt",
+    "postinstall": "echo '✅ Dépendances installées. Utilisez npm run dev pour démarrer.'",
+    "dev": "python3 backend/app.py",
+    "start": "python3 backend/app.py",
+    "serve:frontend": "cd frontend && python3 -m http.server 3030",
+    "dev:all": "concurrently \"npm run dev\" \"npm run serve:frontend\"",
+    "test": "python3 examples/example_evaluation.py --mode all"
+  },
+  "keywords": [
+    "innovation",
+    "achat-public",
+    "france",
+    "daj",
+    "evaluation"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+

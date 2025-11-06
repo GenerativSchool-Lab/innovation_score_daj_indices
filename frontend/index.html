@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Évaluateur d'Innovation - Achat Public</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🎯 Évaluateur d'Innovation</h1>
+                <p class="subtitle">Analysez votre solution selon le cadre français d'évaluation de l'innovation</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Input Section -->
+            <section class="input-section">
+                <div class="card">
+                    <h2>📄 Contenu de votre solution</h2>
+                    <p class="card-description">
+                        Collez ici le contenu de vos slides, votre proposition, ou la description de votre solution.
+                        L'analyse se base sur le Faisceau d'Indices de la DAJ.
+                    </p>
+                    
+                    <textarea 
+                        id="contentInput" 
+                        class="content-input"
+                        placeholder="Exemple: Notre solution utilise une nouvelle technologie d'intelligence artificielle pour optimiser les processus administratifs. Elle répond à un besoin non satisfait dans le secteur public et a été testée avec succès dans plusieurs pilotes. Notre start-up dispose d'un brevet et d'une équipe R&D dédiée..."
+                        rows="10"
+                    ></textarea>
+                    
+                    <div class="input-footer">
+                        <div class="char-count">
+                            <span id="charCount">0</span> caractères
+                        </div>
+                        <button id="analyzeBtn" class="btn btn-primary">
+                            <span class="btn-icon">🔍</span>
+                            Analyser l'innovation
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section id="resultsSection" class="results-section hidden">
+                <!-- Overall Score -->
+                <div class="card score-card">
+                    <div class="score-header">
+                        <h2>📊 Résultat de l'évaluation</h2>
+                        <div id="overallScore" class="score-circle">
+                            <div class="score-value">0%</div>
+                            <div class="score-label">Score</div>
+                        </div>
+                    </div>
+                    
+                    <div id="innovationStatus" class="status-badge">
+                        <span class="status-icon">⏳</span>
+                        <span class="status-text">Analyse en cours...</span>
+                    </div>
+                </div>
+
+                <!-- Dimensions -->
+                <div class="card">
+                    <h2>📈 Scores par dimension</h2>
+                    <div id="dimensionsContainer" class="dimensions-grid">
+                        <!-- Les dimensions seront injectées ici -->
+                    </div>
+                </div>
+
+                <!-- Recommendations -->
+                <div class="card">
+                    <h2>💡 Recommandations</h2>
+                    <div id="recommendationsContainer" class="recommendations-list">
+                        <!-- Les recommandations seront injectées ici -->
+                    </div>
+                </div>
+
+                <!-- Answers Details (Collapsible) -->
+                <div class="card">
+                    <button class="collapse-header" onclick="toggleDetails()">
+                        <h2>🔍 Détails de l'analyse</h2>
+                        <span class="collapse-icon" id="collapseIcon">▼</span>
+                    </button>
+                    <div id="detailsContent" class="details-content hidden">
+                        <div id="answersContainer" class="answers-list">
+                            <!-- Les réponses détaillées seront injectées ici -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Loading State -->
+            <div id="loadingState" class="loading-state hidden">
+                <div class="spinner"></div>
+                <p>Analyse en cours...</p>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>
+                Basé sur le <strong>Faisceau d'Indices</strong> de la 
+                <a href="https://www.economie.gouv.fr/daj/commande-publique/achats-publics-durables-et-dinnovation/achat-public-de-solutions-innovantes" 
+                   target="_blank">Direction des Affaires Juridiques (DAJ)</a>
+            </p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
